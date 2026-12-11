@@ -1,4 +1,8 @@
+<p align="center">
+  <img src="./profile-banner.png" width="100%" alt="Ali Asghar Cybersecurity Banner">
+</p>
 
+---
 
 # Hi, I'm Ali Asghar 👋
 
