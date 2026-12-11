@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/asghar93750-bari/asghar93750-bari/main/Gemini_Generated_Image_a6lh2ma6lh2ma6lh.jpeg" width="100%" alt="Ali Asghar Cybersecurity Banner">
+</p>
 ---
 
 # Hi, I'm Ali Asghar 👋
