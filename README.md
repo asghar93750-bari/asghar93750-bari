@@ -1,9 +1,3 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/asghar93750-bari/asghar93750-bari/main/Ali%20Asghar%20Cybersecurity%20Portfolio%20Banner.png" width="100%" alt="Ali Asghar Cybersecurity Banner">
-</p>
-
----
----
 
 ---
 
