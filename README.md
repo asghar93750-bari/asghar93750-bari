@@ -58,6 +58,11 @@ I enjoy understanding how computer systems work, solving programming problems, a
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=asghar93750-bari&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 </p>
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=asghar93750-bari&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" />
+</p>
 
 ### Official Documentation & Learning Resources
 
